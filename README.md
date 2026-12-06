@@ -10,7 +10,7 @@ Built as a two-person team project in a C# course at HIT (Holon Institute of Tec
 - A shared `Vehicle` base class, with `FuelVehicle` and `ElectricVehicle` layers underneath
 - Interfaces for the attributes each type adds (`ICarAttributes`, `ITruckAttributes`, ...)
 - `VehicleCreator` builds the right vehicle type from the user's choice
-- `ValueRangeExeption`, a custom exception for values outside their allowed range (fuel, charge, doors, tyre pressure)
+- `ValueRangeExeption`, a custom exception for values outside their allowed range (fuel amount, battery charge, number of doors)
 
 ## Structure
 
